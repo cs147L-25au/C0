@@ -33,25 +33,25 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1, // We'll learn about "flex" and other flexbox properties in class!
-    flexDirection: 'column' as const, // Try: 'row' or 'column'
-    alignItems: 'center' as const, // Try: 'flex-start' or 'center' or 'flex-end' 
-    justifyContent: 'center' as const, // Try: 'flex-start' or 'flex-end' or 'space-between' or 'space-around' or 'space evenly'
+    flexDirection: 'column', // Try: 'row' or 'column'
+    alignItems: 'center', // Try: 'flex-start' or 'center' or 'flex-end' 
+    justifyContent: 'center', // Try: 'flex-start' or 'flex-end' or 'space-between' or 'space-around' or 'space evenly'
     backgroundColor: '#ecf0f1', // Try different color hex codes!
     padding: 8, // Try changing this value!
   },
   imageContainer: {
-    flexDirection: 'row' as const,
+    flexDirection: 'row',
   },
   title: {
     fontSize: 24, // Try changing this value!
-    fontWeight: 'bold' as const, // Try: 'light' or 'normal' or 'bold'
-    textAlign: 'center' as const,
+    fontWeight: 'bold', // Try: 'light' or 'normal' or 'bold'
+    textAlign: 'center',
   },
   paragraph: {
     // Try changing these values!
     margin: 24,
     fontSize: 18,
-    textAlign: 'center' as const,
+    textAlign: 'center',
   },
   logo: {
     // Try changing these values!
